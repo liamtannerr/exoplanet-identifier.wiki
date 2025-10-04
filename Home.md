@@ -17,7 +17,7 @@ Columns to remove:
 - Creating two sets of data: 70% of the data were randomly split for training and 30% for testing.
 - Creating a seed to generate the same random number every time to ensure the algorithm always ran on the same random numbers.
 
-Results from https://www.mdpi.com/2079-9292/13/19/3950#B25-electronics-13-03950
+Results from https://www.mdpi.com/2079-9292/13/19/3950#B25-electronics-13-03950  
 Stacking achieved the best performance among all of the algorithms  
 From these nine tested algorithms, five combinations of estimators were created. They were based on the algorithms’ accuracy performances and variation in the union of Ensemble and non-Ensemble algorithms. The proposed estimators were as follows.
 - LGBMC Classifier + Gradient Boosting: Two Ensemble algorithms with high accuracy performance;
