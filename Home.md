@@ -25,6 +25,7 @@ From these nine tested algorithms, five combinations of estimators were created.
 - Random Forest + Gradient Boosting + LGBMC Classifier + XGBC Classifier + Adaboost: Five - - Ensemble algorithms;
 - Random Forest + Naive Bayes: An Ensemble and non-Ensemble algorithm;
 - Random Forest + Adaboost: Two Ensemble algorithms.
-Stacking with Estimator 1 achieved the best performance among all in terms of accuracy with 83.08%
-
+Stacking with Estimator 1 achieved the best performance among all in terms of accuracy with 83.08%  
+The Random Forest algorithm, which joins decision trees, obtained the third-best accuracy among the five algorithms when implemented with its initial hyperparameter values. Random Forest achieved 82.25% of accuracy. This algorithm is simple to implement and has good predictive performance.  
+All algorithms managed to reach an accuracy greater than 80%  
 
