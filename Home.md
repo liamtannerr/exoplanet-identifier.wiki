@@ -12,3 +12,19 @@ Columns to remove:
 -  rows containing false-positive values were removed 
 - Transforming the target column “koi_disposition” into binary values
 - Replacing missing values in the “koi_tce_delivname” column: The missing entries were replaced with the mean of all values present within this column. 
+- Splitting the dataset into two parts: X (independent variables) and y (which was the only target column “koi_disposition”) (dependent variable).
+- Submitting the training and test data to a scaling function StandardScaler, which normalized the data within the same range of values.
+- Creating two sets of data: 70% of the data were randomly split for training and 30% for testing.
+- Creating a seed to generate the same random number every time to ensure the algorithm always ran on the same random numbers.
+
+Results from https://www.mdpi.com/2079-9292/13/19/3950#B25-electronics-13-03950
+Stacking achieved the best performance among all of the algorithms  
+From these nine tested algorithms, five combinations of estimators were created. They were based on the algorithms’ accuracy performances and variation in the union of Ensemble and non-Ensemble algorithms. The proposed estimators were as follows.
+- LGBMC Classifier + Gradient Boosting: Two Ensemble algorithms with high accuracy performance;
+- Neural Network + K Nearest Neighbor + Decision Tree: Three non-Ensemble algorithms;
+- Random Forest + Gradient Boosting + LGBMC Classifier + XGBC Classifier + Adaboost: Five - - Ensemble algorithms;
+- Random Forest + Naive Bayes: An Ensemble and non-Ensemble algorithm;
+- Random Forest + Adaboost: Two Ensemble algorithms.
+Stacking with Estimator 1 achieved the best performance among all in terms of accuracy with 83.08%
+
+
