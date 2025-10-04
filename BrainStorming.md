@@ -19,7 +19,7 @@ gamify make an exo planet
 
 Level 2: assume user is an expert
 User can supply information:
-- user gives a row, its visualized
+- user gives a row, sent to visualizer, sent to game, sent to model 
 - 
 
 Model may give weighted values(most important fields)
